@@ -1,0 +1,9 @@
+*.xlsx
+*.xls
+*.csv
+*.numbers
+!data/sample_data.xlsx
+output/
+__pycache__/
+.pytest_cache/
+.DS_Store

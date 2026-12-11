@@ -1,0 +1,7 @@
+*.xlsx
+!data/sample_data.xlsx
+output/
+__pycache__/
+.pytest_cache/
+.git/
+.DS_Store
